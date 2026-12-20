@@ -1,0 +1,646 @@
+﻿nome_municipio;UGRHI;CBH;bacia_hidrografica
+Santo Anastácio;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Mirandópolis;UGRHI 19;CBH-BT;Baixo Tietê
+Águas de São Pedro;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Guaimbê;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Santa Ernestina;UGRHI 16;CBH-TB;Tietê-Batalha
+Pongaí;UGRHI 16;CBH-TB;Tietê-Batalha
+Pontal;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Nuporanga;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Paraíso;UGRHI 15;CBH-TG;Turvo / Grande
+Rinópolis;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Guzolândia;UGRHI 18;CBH-SJD;São José dos Dourados
+Alambari;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Sales;UGRHI 16;CBH-TB;Tietê-Batalha
+Santa Maria da Serra;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Arealva;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Buritizal;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Divinolândia;UGRHI 04;CBH-PARDO;Pardo
+Bauru;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Zacarias;UGRHI 19;CBH-BT;Baixo Tietê
+Itaí;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Cunha;UGRHI 02;CBH-PS;Paraíba do Sul
+Tarabaí;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Amparo;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Chavantes;UGRHI 17;CBH-MP;Médio Paranapanema
+Colina;UGRHI 12;CBH-BPG;Baixo Pardo / Grande
+Tupi Paulista;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Brodowski;UGRHI 04;CBH-PARDO;Pardo
+Barrinha;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Luiziânia;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Jaci;UGRHI 16;CBH-TB;Tietê-Batalha
+Luís Antonio;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Quadra;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Iaras;UGRHI 17;CBH-MP;Médio Paranapanema
+Lençóis Paulista;UGRHI 13;CBH-TJ;Tietê-Jacaré
+São Miguel Arcanjo;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Natividade da Serra;UGRHI 02;CBH-PS;Paraíba do Sul
+Parisi;UGRHI 15;CBH-TG;Turvo / Grande
+Sandovalina;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Elias Fausto;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Suzanápolis;UGRHI 18;CBH-SJD;São José dos Dourados
+Monteiro Lobato;UGRHI 02;CBH-PS;Paraíba do Sul
+Ubatuba;UGRHI 03;CBH-LN;Litoral Norte
+Juquiá;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Manduri;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Campos do Jordão;UGRHI 01;CBH-SM;Serra da Mantiqueira
+Bento de Abreu;UGRHI 19;CBH-BT;Baixo Tietê
+Santo Antônio da Alegria;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Poá;UGRHI 06;CBH-AT;Alto Tietê
+Joanópolis;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Coroados;UGRHI 19;CBH-BT;Baixo Tietê
+Ipeúna;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Barra do Turvo;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+São Carlos;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Bariri;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Tatuí;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Iepê;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Colômbia;UGRHI 12;CBH-BPG;Baixo Pardo / Grande
+Penápolis;UGRHI 19;CBH-BT;Baixo Tietê
+Nazaré Paulista;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Caieiras;UGRHI 06;CBH-AT;Alto Tietê
+Porto Ferreira;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Marapoama;UGRHI 16;CBH-TB;Tietê-Batalha
+Fernando Prestes;UGRHI 15;CBH-TG;Turvo / Grande
+Pompéia;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Engenheiro Coelho;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Alto Alegre;UGRHI 19;CBH-BT;Baixo Tietê
+Mira Estrela;UGRHI 15;CBH-TG;Turvo / Grande
+Sagres;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Pacaembu;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Mairinque;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Cafelândia;UGRHI 16;CBH-TB;Tietê-Batalha
+Euclides da Cunha Paulista;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Onda Verde;UGRHI 15;CBH-TG;Turvo / Grande
+Pederneiras;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Queiroz;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Ribeirão Preto;UGRHI 04;CBH-PARDO;Pardo
+Paulistânia;UGRHI 17;CBH-MP;Médio Paranapanema
+Rubiácea;UGRHI 19;CBH-BT;Baixo Tietê
+Barbosa;UGRHI 19;CBH-BT;Baixo Tietê
+Paulo de Faria;UGRHI 15;CBH-TG;Turvo / Grande
+Iacanga;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Ibitinga;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Adamantina;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Piedade;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Monte Azul Paulista;UGRHI 15;CBH-TG;Turvo / Grande
+Pedreira;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Osvaldo Cruz;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Promissão;UGRHI 19;CBH-BT;Baixo Tietê
+São Pedro;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Serrana;UGRHI 04;CBH-PARDO;Pardo
+Guarulhos;UGRHI 06;CBH-AT;Alto Tietê
+Nova Campina;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Capela do Alto;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Mongaguá;UGRHI 07;CBH-BS;Baixada Santista
+Campos Novos Paulista;UGRHI 17;CBH-MP;Médio Paranapanema
+Lagoinha;UGRHI 02;CBH-PS;Paraíba do Sul
+Apiaí;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Ribeirão Grande;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Pinhalzinho;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Sertãozinho;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Cássia dos Coqueiros;UGRHI 04;CBH-PARDO;Pardo
+Leme;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Monte Castelo;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Piquerobi;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Potirendaba;UGRHI 16;CBH-TB;Tietê-Batalha
+São Bernardo do Campo;UGRHI 06;CBH-AT;Alto Tietê
+Populina;UGRHI 15;CBH-TG;Turvo / Grande
+Sales Oliveira;UGRHI 04;CBH-PARDO;Pardo
+Nova Europa;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Canas;UGRHI 02;CBH-PS;Paraíba do Sul
+Rosana;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Nova Canaã Paulista;UGRHI 18;CBH-SJD;São José dos Dourados
+Indaiatuba;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Franca;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Presidente Venceslau;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Patrocínio Paulista;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Sarutaiá;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Sorocaba;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Jaborandi;UGRHI 12;CBH-BPG;Baixo Pardo / Grande
+Jales;UGRHI 18;CBH-SJD;São José dos Dourados
+Santa Fé do Sul;UGRHI 18;CBH-SJD;São José dos Dourados
+Monte Aprazível;UGRHI 18;CBH-SJD;São José dos Dourados
+Bom Jesus dos Perdões;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Mendonça;UGRHI 16;CBH-TB;Tietê-Batalha
+Sabino;UGRHI 16;CBH-TB;Tietê-Batalha
+Barra Bonita;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Araçatuba;UGRHI 19;CBH-BT;Baixo Tietê
+"Estrela D&rsquo;Oeste";UGRHI 15;CBH-TG;Turvo / Grande
+Nova Luzitânia;UGRHI 19;CBH-BT;Baixo Tietê
+Itapetininga;UGRHI 14;CBH-ALPA;Alto Paranapanema
+São Caetano do Sul;UGRHI 06;CBH-AT;Alto Tietê
+Fernão;UGRHI 17;CBH-MP;Médio Paranapanema
+Brejo Alegre;UGRHI 19;CBH-BT;Baixo Tietê
+Itobi;UGRHI 04;CBH-PARDO;Pardo
+Cesário Lange;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Lins;UGRHI 16;CBH-TB;Tietê-Batalha
+Olímpia;UGRHI 15;CBH-TG;Turvo / Grande
+Suzano;UGRHI 06;CBH-AT;Alto Tietê
+Piracaia;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Itu;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Santa Albertina;UGRHI 15;CBH-TG;Turvo / Grande
+Palmital;UGRHI 17;CBH-MP;Médio Paranapanema
+São José da Bela Vista;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+São Luís do Paraitinga;UGRHI 02;CBH-PS;Paraíba do Sul
+Pardinho;UGRHI 17;CBH-MP;Médio Paranapanema
+Cedral;UGRHI 15;CBH-TG;Turvo / Grande
+Andradina;UGRHI 19;CBH-BT;Baixo Tietê
+Uru;UGRHI 16;CBH-TB;Tietê-Batalha
+Arapeí;UGRHI 02;CBH-PS;Paraíba do Sul
+Guarujá;UGRHI 07;CBH-BS;Baixada Santista
+Piacatu;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Dumont;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Novais;UGRHI 15;CBH-TG;Turvo / Grande
+Campina do Monte Alegre;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Barra do Chapéu;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Aspásia;UGRHI 15;CBH-TG;Turvo / Grande
+Igaratá;UGRHI 02;CBH-PS;Paraíba do Sul
+Pirapozinho;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Descalvado;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Araraquara;UGRHI;CBH-TJ;Tietê-Jacaré
+Dois Córregos;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Itapuí;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Pratânia;UGRHI 17;CBH-MP;Médio Paranapanema
+"Guarani D&rsquo;Oeste";UGRHI 15;CBH-TG;Turvo / Grande
+Ferraz de Vasconcelos;UGRHI 06;CBH-AT;Alto Tietê
+Quintana;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Itaju;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Cananéia;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Campinas;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Martinópolis;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Hortolândia;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Bom Sucesso de Itararé;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Auriflama;UGRHI 18;CBH-SJD;São José dos Dourados
+Silveiras;UGRHI 02;CBH-PS;Paraíba do Sul
+Santo Antonio do Jardim;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Terra Roxa;UGRHI 12;CBH-BPG;Baixo Pardo / Grande
+Piraju;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Aguaí;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Ribeirão Pires;UGRHI 06;CBH-AT;Alto Tietê
+Pirajuí;UGRHI 16;CBH-TB;Tietê-Batalha
+Cachoeira Paulista;UGRHI 02;CBH-PS;Paraíba do Sul
+Guarantã;UGRHI 16;CBH-TB;Tietê-Batalha
+Angatuba;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Viradouro;UGRHI 12;CBH-BPG;Baixo Pardo / Grande
+Jacupiranga;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Redenção da Serra;UGRHI 02;CBH-PS;Paraíba do Sul
+Anhumas;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Taiuva;UGRHI 15;CBH-TG;Turvo / Grande
+Bernardino de Campos;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Rubinéia;UGRHI 18;CBH-SJD;São José dos Dourados
+Cândido Mota;UGRHI 17;CBH-MP;Médio Paranapanema
+São Bento do Sapucaí;UGRHI 01;CBH-SM;Serra da Mantiqueira
+Emilianópolis;UGRHI 21;CBH-AP;Aquapeí e Peixe
+São João da Boa Vista;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Guará;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Monte Alegre do Sul;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Neves Paulista;UGRHI 18;CBH-SJD;São José dos Dourados
+Nova Granada;UGRHI 15;CBH-TG;Turvo / Grande
+Guararapes;UGRHI 19;CBH-BT;Baixo Tietê
+Jundiaí;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Ouroeste;UGRHI 15;CBH-TG;Turvo / Grande
+Torrinha;UGRHI 13;CBH-TJ;Tietê-Jacaré
+São João de Iracema;UGRHI 18;CBH-SJD;São José dos Dourados
+Nova Odessa;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Paulínia;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Torre de Pedra;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Bady Bassitt;UGRHI 16;CBH-TB;Tietê-Batalha
+Laranjal Paulista;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Sumaré;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Estiva Gerbi;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Corumbataí;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Alumínio;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Glicério;UGRHI 19;CBH-BT;Baixo Tietê
+Peruíbe;UGRHI 07;CBH-BS;Baixada Santista
+Turmalina;UGRHI 15;CBH-TG;Turvo / Grande
+Bertioga;UGRHI 07;CBH-BS;Baixada Santista
+Espírito Santo do Pinhal;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Lindóia;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Santa Cruz da Conceição;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Turiúba;UGRHI 19;CBH-BT;Baixo Tietê
+Iporanga;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Óleo;UGRHI 17;CBH-MP;Médio Paranapanema
+Borebi;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Três Fronteiras;UGRHI 18;CBH-SJD;São José dos Dourados
+Dobrada;UGRHI 16;CBH-TB;Tietê-Batalha
+Mirante do Paranapanema;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Iracemápolis;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Tapiratiba;UGRHI 04;CBH-PARDO;Pardo
+Mariápolis;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Júlio Mesquita;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Pilar do Sul;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Mirassolândia;UGRHI 15;CBH-TG;Turvo / Grande
+Casa Branca;UGRHI 04;CBH-PARDO;Pardo
+Gália;UGRHI 17;CBH-MP;Médio Paranapanema
+Reginópolis;UGRHI 16;CBH-TB;Tietê-Batalha
+Nova Aliança;UGRHI 16;CBH-TB;Tietê-Batalha
+Mogi das Cruzes;UGRHI 06;CBH-AT;Alto Tietê
+Bofete;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Santa Isabel;UGRHI 02;CBH-PS;Paraíba do Sul
+Inúbia Paulista;UGRHI 21;CBH-AP;Aquapeí e Peixe
+"Santa Rita D&rsquo;Oeste";UGRHI 15;CBH-TG;Turvo / Grande
+Guariba;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Cajuru;UGRHI 04;CBH-PARDO;Pardo
+São Vicente;UGRHI 07;CBH-BS;Baixada Santista
+Ipiguá;UGRHI 15;CBH-TG;Turvo / Grande
+Santo Expedito;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Serra Negra;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Dracena;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Santo Antônio de Posse;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Taquarivaí;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Dirce Reis;UGRHI 18;CBH-SJD;São José dos Dourados
+São Joaquim da Barra;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Analândia;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Oscar Bressane;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Cabreúva;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Ibirarema;UGRHI 17;CBH-MP;Médio Paranapanema
+Riolândia;UGRHI 15;CBH-TG;Turvo / Grande
+Santa Cruz das Palmeiras;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Jaú;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Itirapuã;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Vitória Brasil;UGRHI 15;CBH-TG;Turvo / Grande
+São João das Duas Pontes;UGRHI 18;CBH-SJD;São José dos Dourados
+Adolfo;UGRHI 16;CBH-TB;Tietê-Batalha
+Arco Íris;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Pirangi;UGRHI 15;CBH-TG;Turvo / Grande
+Tanabi;UGRHI 15;CBH-TG;Turvo / Grande
+Votorantim;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Areiópolis;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Morungaba;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Américo Brasiliense;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Várzea Paulista;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Nova Guataporanga;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Florínea;UGRHI 17;CBH-MP;Médio Paranapanema
+Ilha Comprida;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Santa Adélia;UGRHI 15;CBH-TG;Turvo / Grande
+Barueri;UGRHI 06;CBH-AT;Alto Tietê
+Taubaté;UGRHI 02;CBH-PS;Paraíba do Sul
+Mirassol;UGRHI 15;CBH-TG;Turvo / Grande
+Bilac;"&lt;&gt;UGRHI 19";CBH-BT;Baixo Tietê
+Morro Agudo;UGRHI 12;CBH-BPG;Baixo Pardo / Grande
+Junqueirópolis;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Cruzália;UGRHI 17;CBH-MP;Médio Paranapanema
+Gavião Peixoto;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Ibirá;UGRHI 16;CBH-TB;Tietê-Batalha
+Santa Rita do Passa Quatro;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Floreal;UGRHI 18;CBH-SJD;São José dos Dourados
+Paraibuna;UGRHI 02;CBH-PS;Paraíba do Sul
+Parapuã;UGRHI 20;CBH-AP;Aquapeí e Peixe
+São Simão;UGRHI 04;CBH-PARDO;Pardo
+Itaporanga;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Caiabu;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Santana do Parnaíba;UGRHI 06;CBH-AT;Alto Tietê
+Severínia;UGRHI 15;CBH-TG;Turvo / Grande
+Caçapava;UGRHI;CBH-PS;Paraíba do Sul
+Ribeirão dos Índios;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Alfredo Marcondes;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Brotas;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Itaóca;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+São Roque;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Cândido Rodrigues;UGRHI 15;CBH-TG;Turvo / Grande
+Urupês;UGRHI 16;CBH-TB;Tietê-Batalha
+Batatais;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Lucianópolis;UGRHI 17;CBH-MP;Médio Paranapanema
+Ipaussu;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Guaiçara;UGRHI 16;CBH-TB;Tietê-Batalha
+Itatiba;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Itapirapuã Paulista;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Arandú;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Jaguariúna;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Guareí;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Itapira;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Pirapora do Bom Jesus;UGRHI 06;CBH-AT;Alto Tietê
+Capivari;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Paraguaçu Paulista;UGRHI 17;CBH-MP;Médio Paranapanema
+Macedônia;UGRHI 15;CBH-TG;Turvo / Grande
+Limeira;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Novo Horizonte;UGRHI 16;CBH-TB;Tietê-Batalha
+Piquete;UGRHI 02;CBH-PS;Paraíba do Sul
+Tabapuã;UGRHI 15;CBH-TG;Turvo / Grande
+Barretos;UGRHI 12;CBH-BPG;Baixo Pardo / Grande
+Taguaí;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Cardoso;UGRHI 15;CBH-TG;Turvo / Grande
+Potim;UGRHI 02;CBH-PS;Paraíba do Sul
+Aramina;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Rio das Pedras;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Pindorama;UGRHI 15;CBH-TG;Turvo / Grande
+Carapicuíba;UGRHI 06;CBH-AT;Alto Tietê
+Tapiraí;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Itupeva;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Presidente Bernardes;UGRHI 22;CBH-PP;Pontal do Paranapanema
+São Francisco;UGRHI 18;CBH-SJD;São José dos Dourados
+Oriente;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Paulicéia;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Lupércio;UGRHI 17;CBH-MP;Médio Paranapanema
+Conchal;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Ubarana;UGRHI 19;CBH-BT;Baixo Tietê
+Buritama;UGRHI 19;CBH-BT;Baixo Tietê
+Ocauçu;UGRHI 17;CBH-MP;Médio Paranapanema
+Jacareí;UGRHI 02;CBH-PS;Paraíba do Sul
+Lutécia;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Sete Barras;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Barão de Antonina;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Presidente Prudente;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Itapevi;UGRHI 06;CBH-AT;Alto Tietê
+São José do Rio Pardo;UGRHI 04;CBH-PARDO;Pardo
+Aparecida;UGRHI 02;CBH-PS;Paraíba do Sul
+Ilhabela;UGRHI 03;CBH-LN;Litoral Norte
+Álvares Machado;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Embu;UGRHI 06;CBH-AT;Alto Tietê
+Vera Cruz;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Espírito Santo do Turvo;UGRHI 17;CBH-MP;Médio Paranapanema
+Águas de Santa Bárbara;UGRHI 17;CBH-MP;Médio Paranapanema
+Cosmópolis;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Santa Lúcia;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Guapiaçu;UGRHI 15;CBH-TG;Turvo / Grande
+Nantes;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Rancharia;UGRHI 17;CBH-MP;Médio Paranapanema
+Irapuã;UGRHI 16;CBH-TB;Tietê-Batalha
+Pontes Gestal;UGRHI 15;CBH-TG;Turvo / Grande
+Trabiju;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Lavínia;UGRHI 19;CBH-BT;Baixo Tietê
+Castilho;UGRHI 19;CBH-BT;Baixo Tietê
+Santa Mercedes;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Guairá;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Igaraçu do Tietê;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Rincão;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Duartina;UGRHI 17;CBH-MP;Médio Paranapanema
+Pindamonhangaba;UGRHI 02;CBH-PS;Paraíba do Sul
+Taboão da Serra;UGRHI 06;CBH-AT;Alto Tietê
+Itaberá;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Cristais Paulista;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Pariquera-Açu;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Sebastianópolis do Sul;UGRHI 18;CBH-SJD;São José dos Dourados
+Urânia;UGRHI 15;CBH-TG;Turvo / Grande
+Taquarituba;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Getulina;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Salto Grande;UGRHI 17;CBH-MP;Médio Paranapanema
+Votuporanga;UGRHI 15;CBH-TG;Turvo / Grande
+Restinga;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Igarapava;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Cabrália Paulista;UGRHI 17;CBH-MP;Médio Paranapanema
+Pedra Bela;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Embaúba;UGRHI 15;CBH-TG;Turvo / Grande
+Itápolis;UGRHI 16;CBH-TB;Tietê-Batalha
+General Salgado;UGRHI 18;CBH-SJD;São José dos Dourados
+Socorro;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Salesópolis;UGRHI 06;CBH-AT;Alto Tietê
+Bebedouro;UGRHI 12;CBH-BPG;Baixo Pardo / Grande
+Santo Antonio do Pinhal;UGRHI 01;CBH-SM;Serra da Mantiqueira
+Santo Antônio do Aracanguá;UGRHI 19;CBH-BT;Baixo Tietê
+Balbinos;UGRHI 16;CBH-TB;Tietê-Batalha
+Álvares Florence;UGRHI 15;CBH-TG;Turvo / Grande
+Pereira Barreto;UGRHI 19;CBH-BT;Baixo Tietê
+Altair;UGRHI 12;CBH-BPG;Baixo Pardo / Grande
+Holambra;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Fartura;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Borá;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Itanhaém;UGRHI 07;CBH-BS;Baixada Santista
+Tremembé;UGRHI 02;CBH-PS;Paraíba do Sul
+Ribeirão Branco;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Itatinga;UGRHI 17;CBH-MP;Médio Paranapanema
+Irapuru;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Itariri;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+São Manuel;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Itapura;UGRHI 19;CBH-BT;Baixo Tietê
+Vista Alegre do Alto;UGRHI 15;CBH-TG;Turvo / Grande
+Cosmorama;UGRHI 15;CBH-TG;Turvo / Grande
+Américo de Campos;UGRHI 15;CBH-TG;Turvo / Grande
+Mauá;UGRHI 06;CBH-AT;Alto Tietê
+Catiguá;UGRHI 15;CBH-TG;Turvo / Grande
+Bocaina;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Macatuba;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Areias;UGRHI 02;CBH-PS;Paraíba do Sul
+Ribeirão do Sul;UGRHI 17;CBH-MP;Médio Paranapanema
+"Palmeira D&rsquo;Oeste";UGRHI 18;CBH-SJD;São José dos Dourados
+Porangaba;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Ipuã;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Tabatinga;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Boracéia;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Macaubal;UGRHI 19;CBH-BT;Baixo Tietê
+Agudos;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Indiana;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Caiuá;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Gabriel Monteiro;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Pedrinhas Paulista;UGRHI 17;CBH-MP;Médio Paranapanema
+Meridiano;UGRHI 15;CBH-TG;Turvo / Grande
+Riversul;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Indiaporã;UGRHI 15;CBH-TG;Turvo / Grande
+Avaí;UGRHI 16;CBH-TB;Tietê-Batalha
+Botucatu;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Atibaia;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Jandira;UGRHI 06;CBH-AT;Alto Tietê
+Dourado;UGRHI 13;CBH-TJ;Tietê-Jacaré
+São Sebastião da Grama;UGRHI 04;CBH-PARDO;Pardo
+Porto Feliz;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Santos;UGRHI 07;CBH-BS;Baixada Santista
+São Sebastião;UGRHI 03;CBH-LN;Litoral Norte
+Pradópolis;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Canitar;UGRHI 17;CBH-MP;Médio Paranapanema
+Avaré;UGRHI 17;CBH-MP;Médio Paranapanema
+Ourinhos;UGRHI 17;CBH-MP;Médio Paranapanema
+Guaraçaí;UGRHI 19;CBH-BT;Baixo Tietê
+Tupã;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Borborema;UGRHI 16;CBH-TB;Tietê-Batalha
+Roseira;UGRHI 02;CBH-PS;Paraíba do Sul
+Pedranópolis;UGRHI 15;CBH-TG;Turvo / Grande
+Mineiros do Tietê;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Rio Claro;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Platina;UGRHI 17;CBH-MP;Médio Paranapanema
+Águas de Lindóia;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Franco da Rocha;UGRHI 06;CBH-AT;Alto Tietê
+União Paulista;UGRHI 19;CBH-BT;Baixo Tietê
+Marinópolis;UGRHI 18;CBH-SJD;São José dos Dourados
+Ribeira;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Sud Mennucci;UGRHI 19;CBH-BT;Baixo Tietê
+Sarapuí;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Vargem Grande Paulista;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Pereiras;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Miracatu;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+São Lourenço da Serra;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Cerquilho;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Cordeirópolis;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Biritiba Mirim;UGRHI 06;CBH-AT;Alto Tietê
+Americana;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Pracinha;UGRHI 21;CBH-AP;Aquapeí e Peixe
+São José do Rio Preto;UGRHI 15;CBH-TG;Turvo / Grande
+Pedregulho;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Planalto;UGRHI 19;CBH-BT;Baixo Tietê
+Monções;UGRHI 19;CBH-BT;Baixo Tietê
+Santa Salete;UGRHI 18;CBH-SJD;São José dos Dourados
+Santa Gertrudes;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Paranapuã;UGRHI 15;CBH-TG;Turvo / Grande
+Tietê;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Presidente Epitácio;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Coronel Macedo;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Flórida Paulista;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Valparaíso;UGRHI 19;CBH-BT;Baixo Tietê
+Narandiba;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Avanhandava;UGRHI 19;CBH-BT;Baixo Tietê
+Vargem Grande do Sul;UGRHI 04;CBH-PARDO;Pardo
+Tambaú;UGRHI 04;CBH-PARDO;Pardo
+Ubirajara;UGRHI 17;CBH-MP;Médio Paranapanema
+Valinhos;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Bálsamo;UGRHI 15;CBH-TG;Turvo / Grande
+Mococa;UGRHI 04;CBH-PARDO;Pardo
+Ariranha;UGRHI 15;CBH-TG;Turvo / Grande
+Taiaçu;UGRHI 15;CBH-TG;Turvo / Grande
+Bragança Paulista;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Embu-Guaçu;UGRHI 06;CBH-AT;Alto Tietê
+Capão Bonito;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Palmares Paulista;UGRHI 15;CBH-TG;Turvo / Grande
+Tejupá;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Murutinga do Sul;UGRHI 19;CBH-BT;Baixo Tietê
+São José do Barreiro;UGRHI 02;CBH-PS;Paraíba do Sul
+Clementina;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Salto de Pirapora;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Gastão Vidigal;UGRHI 19;CBH-BT;Baixo Tietê
+Itapecerica da Serra;UGRHI 06;CBH-AT;Alto Tietê
+Caraguatatuba;UGRHI 03;CBH-LN;Litoral Norte
+Jeriquara;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Birigui;UGRHI 19;CBH-BT;Baixo Tietê
+Assis;UGRHI 17;CBH-MP;Médio Paranapanema
+Osasco;UGRHI 06;CBH-AT;Alto Tietê
+Louveira;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Diadema;UGRHI 06;CBH-AT;Alto Tietê
+Anhembi;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Miguelópolis;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Salmourão;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Ibiúna;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Garça;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Lorena;UGRHI 02;CBH-PS;Paraíba do Sul
+Panorama;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Echaporã;UGRHI 17;CBH-MP;Médio Paranapanema
+Quatá;UGRHI 17;CBH-MP;Médio Paranapanema
+Cravinhos;UGRHI 04;CBH-PARDO;Pardo
+Maracaí;UGRHI 17;CBH-MP;Médio Paranapanema
+Altinópolis;UGRHI 04;CBH-PARDO;Pardo
+Jambeiro;UGRHI 02;CBH-PS;Paraíba do Sul
+Saltinho;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Elisiário;UGRHI 16;CBH-TB;Tietê-Batalha
+Guaratinguetá;UGRHI 02;CBH-PS;Paraíba do Sul
+Conchas;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Campo Limpo Paulista;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Serra Azul;UGRHI 04;CBH-PARDO;Pardo
+Tuiuti;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Guararema;UGRHI 02;CBH-PS;Paraíba do Sul
+Taquaral;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Santa Branca;UGRHI 02;CBH-PS;Paraíba do Sul
+Nipoã;UGRHI 19;CBH-BT;Baixo Tietê
+Poloni;UGRHI 19;CBH-BT;Baixo Tietê
+Matão;UGRHI 16;CBH-TB;Tietê-Batalha
+Cotia;UGRHI 06;CBH-AT;Alto Tietê
+Nova Castilho;UGRHI 19;CBH-BT;Baixo Tietê
+Lourdes;UGRHI 19;CBH-BT;Baixo Tietê
+"Santa Bárbara D&rsquo;Oeste";UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+São Paulo;UGRHI 06;CBH-AT;Alto Tietê
+Valentim Gentil;UGRHI 15;CBH-TG;Turvo / Grande
+Mogi Guaçu;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Santópolis do Aguapeí;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Icém;UGRHI 12;CBH-BPG;Baixo Pardo / Grande
+Bananal;UGRHI 02;CBH-PS;Paraíba do Sul
+Jumirim;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Cubatão;UGRHI 07;CBH-BS;Baixada Santista
+Queluz;UGRHI 02;CBH-PS;Paraíba do Sul
+Herculândia;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Araçariguama;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Cajamar;UGRHI 06;CBH-AT;Alto Tietê
+Paranapanema;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Braúna;UGRHI 19;CBH-BT;Baixo Tietê
+Marília;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Ouro Verde;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Monte Mor;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Santo André;UGRHI 06;CBH-AT;Alto Tietê
+Jarinu;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Eldorado;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+"Santa Clara D&rsquo;Oeste";UGRHI 15;CBH-TG;Turvo / Grande
+Santana da Ponte Pensa;UGRHI 18;CBH-SJD;São José dos Dourados
+Lucélia;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Vargem;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Santa Rosa de Viterbo;UGRHI 04;CBH-PARDO;Pardo
+Timburi;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Marabá Paulista;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Estrela do Norte;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Cruzeiro;UGRHI 02;CBH-PS;Paraíba do Sul
+Cajati;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Pitangueiras;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Santa Cruz do Rio Pardo;UGRHI 17;CBH-MP;Médio Paranapanema
+Itajobi;UGRHI 16;CBH-TB;Tietê-Batalha
+Santa Cruz da Esperança;UGRHI 04;CBH-PARDO;Pardo
+João Ramalho;UGRHI 17;CBH-MP;Médio Paranapanema
+Bastos;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Teodoro Sampaio;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Iguape;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Araçoiaba da Serra;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Guapiara;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Itaquaquecetuba;UGRHI 06;CBH-AT;Alto Tietê
+Araras;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Lavrinhas;UGRHI 02;CBH-PS;Paraíba do Sul
+Ilha Solteira;UGRHI 18;CBH-SJD;São José dos Dourados
+Cerqueira César;UGRHI 17;CBH-MP;Médio Paranapanema
+Cajobi;UGRHI 15;CBH-TG;Turvo / Grande
+São Pedro do Turvo;UGRHI 17;CBH-MP;Médio Paranapanema
+Vinhedo;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Taquaritinga;UGRHI 16;CBH-TB;Tietê-Batalha
+Guaraci;UGRHI 12;CBH-BPG;Baixo Pardo / Grande
+Caconde;UGRHI 04;CBH-PARDO;Pardo
+Iperó;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Magda;UGRHI 19;CBH-BT;Baixo Tietê
+"São João do Pau D&rsquo;Alho";UGRHI 20;CBH-AP;Aquapeí e Peixe
+Mogi Mirim;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+José Bonifácio;UGRHI 19;CBH-BT;Baixo Tietê
+Piracicaba;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Tarumã;UGRHI 17;CBH-MP;Médio Paranapanema
+Ibaté;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Iacri;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Charqueada;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+"Aparecida D&rsquo;Oeste";UGRHI 18;CBH-SJD;São José dos Dourados
+Itararé;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Orindiúva;UGRHI 15;CBH-TG;Turvo / Grande
+Francisco Morato;UGRHI 06;CBH-AT;Alto Tietê
+Mombuca;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Rafard;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Ribeirão Corrente;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Pirassununga;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Salto;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Palestina;UGRHI 15;CBH-TG;Turvo / Grande
+Itapeva;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Regente Feijó;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Registro;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Mairiporã;UGRHI 06;CBH-AT;Alto Tietê
+Ituverava;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Catanduva;UGRHI 15;CBH-TG;Turvo / Grande
+Motuca;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Fernandópolis;UGRHI 15;CBH-TG;Turvo / Grande
+Álvaro de Carvalho;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Orlândia;UGRHI 12;CBH-BPG;Baixo Pardo / Grande
+Piratininga;UGRHI 16;CBH-TB;Tietê-Batalha
+Artur Nogueira;UGRHI 05;CBH-PCJ;Piracicaba / Capivari / Jundiaí
+Arujá;UGRHI 06;CBH-AT;Alto Tietê
+Dolcinópolis;UGRHI 15;CBH-TG;Turvo / Grande
+Jaboticabal;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Presidente Alves;UGRHI 16;CBH-TB;Tietê-Batalha
+São José dos Campos;UGRHI 02;CBH-PS;Paraíba do Sul
+Boa Esperança do Sul;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Taciba;UGRHI 22;CBH-PP;Pontal do Paranapanema
+Pontalinda;UGRHI 18;CBH-SJD;São José dos Dourados
+Buri;UGRHI 14;CBH-ALPA;Alto Paranapanema
+Monte Alto;UGRHI 15;CBH-TG;Turvo / Grande
+Uchoa;UGRHI 15;CBH-TG;Turvo / Grande
+Ribeirão Bonito;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Águas da Prata;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Jardinópolis;UGRHI 04;CBH-PARDO;Pardo
+Pedro de Toledo;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul
+Rio Grande da Serra;UGRHI 06;CBH-AT;Alto Tietê
+Alvinlândia;UGRHI 17;CBH-MP;Médio Paranapanema
+Flora Rica;UGRHI 21;CBH-AP;Aquapeí e Peixe
+Mesópolis;UGRHI 15;CBH-TG;Turvo / Grande
+Nova Independência;UGRHI 20;CBH-AP;Aquapeí e Peixe
+Nhandeara;UGRHI 18;CBH-SJD;São José dos Dourados
+Praia Grande;UGRHI 07;CBH-BS;Baixada Santista
+Rifaina;UGRHI 08;CBH-SMG;Sapucaí-Mirim / Grande
+Guatapará;UGRHI 09;CBH-MOGI;Mogi-Guaçu
+Itirapina;UGRHI 13;CBH-TJ;Tietê-Jacaré
+Boituva;UGRHI 10;CBH-SMT;Sorocaba e Médio Tietê
+Juquitiba;UGRHI 11;CBH-RB;Ribeira do Iguape e Litoral Sul

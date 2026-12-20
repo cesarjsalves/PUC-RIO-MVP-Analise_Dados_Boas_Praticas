@@ -1,0 +1,646 @@
+﻿Codigo;Nome;Indice_Cob
+3550308;SÒo Paulo;27,39
+3500105;Adamantina;8,98
+3500204;Adolfo;7,36
+3500303;AguaÝ;13,18
+3500501;┴guas de Lind¾ia;23,21
+3500402;┴guas da Prata;35,72
+3500600;┴guas de SÒo Pedro;15,28
+3500709;Agudos;20,97
+3500808;Alfredo Marcondes;7,96
+3500907;Altair;16,24
+3501004;Altin¾polis;24,02
+3501103;Alto Alegre;12,58
+3501202;┴lvares Florence;12,84
+3501301;┴lvares Machado;10,64
+3501400;┴lvaro de Carvalho;27,65
+3501509;AlvinlÔndia;25,37
+3501608;Americana;12,06
+3501707;AmÚrico Brasiliense;14,73
+3501806;AmÚrico de Campos;13,24
+3501905;Amparo;22,64
+3502002;AnalÔndia;26,68
+3502101;Andradina;10,56
+3502200;Angatuba;20,45
+3502309;Anhembi;21,56
+3502408;Anhumas;13,82
+3502507;Aparecida;26,08
+3502606;Aparecida d`Oeste;10,95
+3502705;ApiaÝ;66,04
+3502804;Araþatuba;6,79
+3502903;Araþoiaba da Serra;22,92
+3503000;Aramina;8,22
+3503109;Arandu;8,48
+3503208;Araraquara;13,26
+3503307;Araras;12,03
+3503406;Arealva;13,44
+3503505;Areias;43,01
+3503604;Arei¾polis;7,78
+3503703;Ariranha;10,13
+3503802;Artur Nogueira;11,07
+3503901;Arujß;41,57
+3504008;Assis;16,20
+3504107;Atibaia;32,74
+3504206;Auriflama;12,18
+3504305;AvaÝ;16,63
+3504404;Avanhandava;10,98
+3504503;AvarÚ;13,36
+3504602;Bady Bassitt;10,84
+3504701;Balbinos;10,40
+3504800;Bßlsamo;9,98
+3504909;Bananal;51,22
+3505005;BarÒo de Antonina;16,37
+3505104;Barbosa;11,56
+3505203;Bariri;7,35
+3505302;Barra Bonita;7,80
+3505401;Barra do Turvo;76,31
+3505500;Barretos;13,74
+3505609;Barrinha;15,05
+3505708;Barueri;18,55
+3505807;Bastos;12,16
+3505906;Batatais;13,35
+3506003;Bauru;19,85
+3506102;Bebedouro;9,76
+3506201;Bento de Abreu;12,15
+3506300;Bernardino de Campos;9,94
+3506409;Bilac;9,38
+3506508;Birigui;8,66
+3506607;Biritiba-Mirim;55,91
+3506706;Boa Esperanþa do Sul;17,74
+3506805;Bocaina;20,17
+3506904;Bofete;31,09
+3507001;Boituva;14,70
+3507100;Bom Jesus dos Perd§es;54,48
+3507209;Borß;15,83
+3507308;BoracÚia;7,90
+3507407;Borborema;9,15
+3507506;Botucatu;19,74
+3507605;Braganþa Paulista;20,30
+3507704;Bra·na;11,42
+3507803;Brodowski;13,02
+3507902;Brotas;19,33
+3508009;Buri;24,31
+3508108;Buritama;8,10
+3508207;Buritizal;19,78
+3508306;Cabrßlia Paulista;17,25
+3508405;Cabre·va;47,06
+3508504;Caþapava;18,03
+3508603;Cachoeira Paulista;15,58
+3508702;Caconde;21,10
+3508801;CafelÔndia;13,62
+3508900;Caiabu;14,06
+3509007;Caieiras;34,92
+3509106;Caiuß;8,79
+3509205;Cajamar;25,11
+3509304;Cajobi;11,23
+3509403;Cajuru;25,00
+3509502;Campinas;14,39
+3509601;Campo Limpo Paulista;31,44
+3509700;Campos do JordÒo;73,09
+3509809;Campos Novos Paulista;15,30
+3509908;CananÚia;85,30
+3510005;CÔndido Mota;6,51
+3510104;CÔndido Rodrigues;10,93
+3510203;CapÒo Bonito;40,42
+3510302;Capela do Alto;21,27
+3510401;Capivari;15,47
+3510500;Caraguatatuba;77,08
+3510609;CarapicuÝba;11,95
+3510708;Cardoso;12,39
+3510807;Casa Branca;13,80
+3510906;Cßssia dos Coqueiros;23,83
+3511003;Castilho;17,26
+3511102;Catanduva;10,21
+3511201;Catiguß;12,69
+3511300;Cedral;10,57
+3511409;Cerqueira CÚsar;11,19
+3511607;Cesßrio Lange;12,26
+3511508;Cerquilho;10,13
+3511706;Charqueada;18,61
+3511904;Clementina;10,55
+3512001;Colina;8,91
+3512100;Col¶mbia;13,94
+3512209;Conchal;7,80
+3512308;Conchas;18,51
+3512407;Cordeir¾polis;8,85
+3512506;Coroados;9,77
+3512605;Coronel Macedo;14,79
+3512704;CorumbataÝ;21,53
+3512803;Cosm¾polis;15,29
+3512902;Cosmorama;12,23
+3513009;Cotia;59,47
+3513108;Cravinhos;8,36
+3513207;Cristais Paulista;18,34
+3513306;Cruzßlia;3,72
+3513405;Cruzeiro;36,65
+3513504;CubatÒo;69,99
+3513603;Cunha;34,50
+3513702;Descalvado;21,45
+3513801;Diadema;11,08
+3513900;DivinolÔndia;21,67
+3514007;Dobrada;6,92
+3514106;Dois C¾rregos;12,78
+3514205;Dolcin¾polis;8,28
+3514304;Dourado;27,21
+3514403;Dracena;9,47
+3514502;Duartina;18,28
+3514601;Dumont;6,96
+3514700;EchaporÒ;22,40
+3514809;Eldorado;82,62
+3514908;Elias Fausto;12,20
+3515004;Embu das Artes;35,67
+3515103;Embu-Guaþu;58,34
+3515301;Estrela do Norte;9,78
+3515202;Estrela d`Oeste;13,28
+3515400;Fartura;14,14
+3515608;Fernando Prestes;12,42
+3515509;Fernand¾polis;12,10
+3515707;Ferraz de Vasconcelos;21,66
+3515806;Flora Rica;9,47
+3515905;Floreal;10,93
+3516002;Fl¾rida Paulista;9,15
+3516101;FlorÝnia;5,24
+3516200;Franca;16,63
+3516309;Francisco Morato;30,60
+3516408;Franco da Rocha;40,56
+3516507;Gabriel Monteiro;13,39
+3516606;Gßlia;23,47
+3516705;Garþa;21,65
+3516804;GastÒo Vidigal;11,91
+3516903;General Salgado;13,61
+3517000;Getulina;13,35
+3517109;GlicÚrio;8,87
+3517208;Guaiþara;8,31
+3517307;GuaimbÛ;11,47
+3517406;GuaÝra;10,09
+3517505;Guapiaþu;11,21
+3517604;Guapiara;44,63
+3517703;Guarß;7,86
+3517802;GuaraþaÝ;15,53
+3517901;Guaraci;11,02
+3518008;Guarani d`Oeste;11,11
+3518107;GuarantÒ;14,70
+3518206;Guararapes;10,91
+3518305;Guararema;27,88
+3518404;Guaratinguetß;33,01
+3518503;GuareÝ;23,42
+3518602;Guariba;6,64
+3518701;Guarujß;58,15
+3518800;Guarulhos;38,22
+3518909;GuzolÔndia;11,21
+3519006;HerculÔndia;6,46
+3519105;Iacanga;13,64
+3519204;Iacri;12,31
+3519303;IbatÚ;18,32
+3519402;Ibirß;13,91
+3519501;Ibirarema;6,47
+3519600;Ibitinga;11,90
+3519709;Ibi·na;62,09
+3519808;IcÚm;14,73
+3519907;IepÛ;8,88
+3520004;Igaraþu do TietÛ;6,15
+3520103;Igarapava;17,80
+3520202;Igaratß;32,05
+3520301;Iguape;86,76
+3520400;Ilhabela;94,13
+3520509;Indaiatuba;14,48
+3520608;Indiana;14,79
+3520707;IndiaporÒ;9,52
+3520806;In·bia Paulista;12,48
+3520905;Ipaussu;13,57
+3521002;Iper¾;37,91
+3521101;Ipe·na;22,78
+3521200;Iporanga;90,89
+3521309;IpuÒ;8,02
+3521408;Iracemßpolis;12,99
+3521507;IrapuÒ;15,04
+3521606;Irapuru;8,32
+3521705;Itaberß;20,61
+3521804;ItaÝ;13,37
+3521903;Itajobi;10,73
+3522000;Itaju;10,86
+3522109;ItanhaÚm;85,87
+3522208;Itapecerica da Serra;53,17
+3522307;Itapetininga;22,77
+3522406;Itapeva;20,98
+3522505;Itapevi;38,16
+3522604;Itapira;18,50
+3522703;Itßpolis;10,23
+3522802;Itaporanga;17,93
+3522901;ItapuÝ;5,02
+3523008;Itapura;7,20
+3523107;Itaquaquecetuba;12,79
+3523206;ItararÚ;21,91
+3523305;Itariri;76,21
+3523404;Itatiba;21,59
+3523503;Itatinga;16,53
+3523602;Itirapina;23,02
+3523701;ItirapuÒ;18,93
+3523800;Itobi;15,67
+3523909;Itu;25,84
+3524006;Itupeva;23,06
+3524105;Ituverava;10,66
+3524204;Jaborandi;8,14
+3524303;Jaboticabal;5,93
+3524402;JacareÝ;18,55
+3524501;Jaci;11,32
+3524600;Jacupiranga;71,01
+3524709;Jaguari·na;15,52
+3524808;Jales;11,38
+3524907;Jambeiro;27,38
+3525003;Jandira;17,64
+3525102;Jardin¾polis;12,19
+3525201;Jarinu;31,65
+3525300;Ja·;7,93
+3525409;Jeriquara;12,73
+3525508;Joan¾polis;33,02
+3525607;JoÒo Ramalho;10,94
+3525706;JosÚ Bonifßcio;10,26
+3525805;J·lio Mesquita;14,06
+3525904;JundiaÝ;35,62
+3526001;Junqueir¾polis;9,26
+3526100;Juquiß;78,70
+3526209;Juquitiba;82,22
+3526308;Lagoinha;24,48
+3526407;Laranjal Paulista;11,12
+3526506;LavÝnia;11,33
+3526605;Lavrinhas;32,38
+3526704;Leme;12,58
+3526803;Lenþ¾is Paulista;9,92
+3526902;Limeira;11,91
+3527009;Lind¾ia;24,29
+3527108;Lins;10,64
+3527207;Lorena;21,14
+3527306;Louveira;24,43
+3527405;LucÚlia;10,31
+3527504;Lucian¾polis;17,66
+3527603;LuÝs Ant¶nio;28,83
+3527702;LuiziÔnia;15,05
+3527801;LupÚrcio;26,57
+3527900;LutÚcia;14,94
+3528007;Macatuba;9,22
+3528106;Macaubal;13,14
+3528205;Maced¶nia;11,64
+3528304;Magda;18,54
+3528403;Mairinque;36,39
+3528502;MairiporÒ;59,92
+3528601;Manduri;11,54
+3528700;Marabß Paulista;8,96
+3528809;MaracaÝ;6,33
+3528908;Marißpolis;6,27
+3529005;MarÝlia;21,12
+3529104;Marin¾polis;10,61
+3529203;Martin¾polis;12,50
+3529302;MatÒo;15,76
+3529401;Mauß;18,21
+3529500;Mendonþa;11,74
+3529609;Meridiano;16,58
+3529708;Miguel¾polis;6,87
+3529807;Mineiros do TietÛ;9,97
+3530003;Mira Estrela;8,83
+3529906;Miracatu;80,93
+3530102;Mirand¾polis;11,97
+3530201;Mirante do Paranapanema;7,17
+3530300;Mirassol;10,30
+3530409;MirassolÔndia;12,54
+3530508;Mococa;19,82
+3530607;Mogi das Cruzes;39,38
+3530706;Mogi Guaþu;12,70
+3530805;Mogi Mirim;9,24
+3530904;Mombuca;17,03
+3531001;Monþ§es;11,88
+3531100;Mongaguß;84,37
+3531209;Monte Alegre do Sul;31,29
+3531308;Monte Alto;15,18
+3531407;Monte AprazÝvel;10,56
+3531506;Monte Azul Paulista;9,56
+3531605;Monte Castelo;15,84
+3531803;Monte Mor;14,63
+3531704;Monteiro Lobato;49,11
+3531902;Morro Agudo;8,88
+3532009;Morungaba;24,06
+3532108;Murutinga do Sul;12,58
+3532207;Narandiba;15,80
+3532306;Natividade da Serra;41,47
+3532405;NazarÚ Paulista;44,35
+3532504;Neves Paulista;8,76
+3532603;Nhandeara;13,14
+3532702;NipoÒ;12,97
+3532801;Nova Alianþa;13,59
+3532900;Nova Europa;9,38
+3533007;Nova Granada;12,67
+3533106;Nova Guataporanga;4,05
+3533205;Nova IndependÛncia;12,14
+3533304;Nova LuzitÔnia;15,33
+3533403;Nova Odessa;11,20
+3533502;Novo Horizonte;16,06
+3533601;Nuporanga;8,79
+3533700;Ocauþu;26,58
+3533809;Ëleo;10,76
+3533908;OlÝmpia;15,13
+3534005;Onda Verde;11,98
+3534104;Oriente;25,31
+3534203;Orindi·va;13,36
+3534302;OrlÔndia;8,38
+3534401;Osasco;8,89
+3534500;Oscar Bressane;19,37
+3534609;Osvaldo Cruz;11,75
+3534708;Ourinhos;10,21
+3534807;Ouro Verde;12,26
+3534906;Pacaembu;8,66
+3535002;Palestina;12,33
+3535101;Palmares Paulista;11,52
+3535200;Palmeira d`Oeste;10,87
+3535309;Palmital;7,08
+3535408;Panorama;11,26
+3535507;Paraguaþu Paulista;10,53
+3535606;Paraibuna;32,84
+3535705;ParaÝso;10,09
+3535804;Paranapanema;14,74
+3536109;Pardinho;19,17
+3535903;ParanapuÒ;7,02
+3536000;ParapuÒ;8,03
+3536208;Pariquera-Aþu;64,59
+3536307;PatrocÝnio Paulista;24,02
+3536406;PaulicÚia;18,93
+3536505;PaulÝnia;11,50
+3536604;Paulo de Faria;11,41
+3536703;Pederneiras;12,24
+3536802;Pedra Bela;22,89
+3536901;Pedran¾polis;11,73
+3537008;Pedregulho;27,91
+3537107;Pedreira;20,89
+3537206;Pedro de Toledo;90,61
+3537305;Penßpolis;9,41
+3537404;Pereira Barreto;7,28
+3537503;Pereiras;11,10
+3537602;PeruÝbe;80,63
+3537701;Piacatu;16,40
+3537800;Piedade;46,03
+3537909;Pilar do Sul;32,26
+3538006;Pindamonhangaba;30,94
+3538105;Pindorama;10,61
+3515186;EspÝrito Santo do Pinhal;19,83
+3538204;Pinhalzinho;22,85
+3538303;Piquerobi;8,11
+3538501;Piquete;49,66
+3538600;Piracaia;29,86
+3538709;Piracicaba;17,18
+3539301;Pirassununga;14,84
+3538808;Piraju;17,90
+3538907;PirajuÝ;14,32
+3539004;Pirangi;8,62
+3539103;Pirapora do Bom Jesus;40,79
+3539202;Pirapozinho;9,00
+3539400;Piratininga;22,14
+3539509;Pitangueiras;8,02
+3539608;Planalto;16,34
+3539707;Platina;10,97
+3539806;Poß;9,18
+3539905;Poloni;12,03
+3540002;PompÚia;15,72
+3540101;PongaÝ;9,47
+3540200;Pontal;8,43
+3540309;Pontes Gestal;15,63
+3540408;Populina;9,71
+3540507;Porangaba;16,78
+3540606;Porto Feliz;15,60
+3540705;Porto Ferreira;15,98
+3540804;Potirendaba;12,04
+3540903;Prad¾polis;9,69
+3541000;Praia Grande;68,69
+3541109;Presidente Alves;23,32
+3541208;Presidente Bernardes;12,02
+3541307;Presidente Epitßcio;6,96
+3541406;Presidente Prudente;13,27
+3541505;Presidente Venceslau;8,48
+3541604;PromissÒo;12,44
+3541703;Quatß;14,17
+3541802;Queiroz;14,03
+3541901;Queluz;34,20
+3542008;Quintana;17,21
+3542107;Rafard;14,11
+3542206;Rancharia;11,90
+3542305;RedenþÒo da Serra;29,52
+3542404;Regente Feij¾;11,79
+3542503;Regin¾polis;15,22
+3542602;Registro;55,59
+3542701;Restinga;17,10
+3542800;Ribeira;60,17
+3542909;RibeirÒo Bonito;23,29
+3543006;RibeirÒo Branco;43,89
+3543105;RibeirÒo Corrente;12,93
+3543204;RibeirÒo do Sul;9,31
+3543303;RibeirÒo Pires;48,96
+3543402;RibeirÒo Preto;9,19
+3543501;Riversul;20,49
+3543600;Rifaina;34,11
+3543709;RincÒo;14,32
+3543808;Rin¾polis;12,61
+3543907;Rio Claro;16,58
+3544004;Rio das Pedras;10,98
+3544103;Rio Grande da Serra;66,71
+3544202;RiolÔndia;11,51
+3544301;Roseira;26,76
+3544400;Rubißcea;12,84
+3544509;RubinÚia;5,54
+3544608;Sabino;10,31
+3544707;Sagres;10,18
+3544806;Sales;18,98
+3544905;Sales Oliveira;9,55
+3545001;Sales¾polis;45,57
+3545100;SalmourÒo;12,88
+3545209;Salto;15,31
+3545407;Salto Grande;12,41
+3545308;Salto de Pirapora;22,69
+3545506;Sandovalina;8,80
+3545605;Santa AdÚlia;11,94
+3545704;Santa Albertina;9,72
+3545803;Santa Bßrbara d`Oeste;10,88
+3500550;┴guas de Santa Bßrbara;17,30
+3546009;Santa Branca;25,63
+3546108;Santa Clara d`Oeste;7,76
+3546207;Santa Cruz da ConceiþÒo;17,59
+3546306;Santa Cruz das Palmeiras;15,30
+3546405;Santa Cruz do Rio Pardo;10,80
+3546504;Santa Ernestina;8,73
+3546603;Santa FÚ do Sul;8,69
+3546702;Santa Gertrudes;13,39
+3546801;Santa Isabel;37,37
+3546900;Santa L·cia;15,62
+3547007;Santa Maria da Serra;18,09
+3547106;Santa Mercedes;5,49
+3547403;Santa Rita d`Oeste;11,58
+3547502;Santa Rita do Passa Quatro;21,93
+3547601;Santa Rosa de Viterbo;21,07
+3547304;Santana de ParnaÝba;42,96
+3547205;Santana da Ponte Pensa;10,83
+3547700;Santo Anastßcio;8,35
+3547809;Santo AndrÚ;47,79
+3547908;Santo Ant¶nio da Alegria;21,31
+3548104;Santo Ant¶nio do Jardim;16,65
+3548203;Santo Ant¶nio do Pinhal;50,73
+3548005;Santo Ant¶nio de Posse;13,06
+3548302;Santo Expedito;7,56
+3548401;Sant¾polis do AguapeÝ;15,81
+3548500;Santos;73,60
+3548609;SÒo Bento do SapucaÝ;40,37
+3548708;SÒo Bernardo do Campo;52,55
+3548807;SÒo Caetano do Sul;1,63
+3548906;SÒo Carlos;22,45
+3549003;SÒo Francisco;10,41
+3549102;SÒo JoÒo da Boa Vista;18,84
+3549201;SÒo JoÒo das Duas Pontes;14,13
+3549300;SÒo JoÒo do Pau d`Alho;7,61
+3549409;SÒo Joaquim da Barra;7,86
+3549607;SÒo JosÚ do Barreiro;60,66
+3549508;SÒo JosÚ da Bela Vista;12,06
+3549904;SÒo JosÚ dos Campos;26,94
+3549706;SÒo JosÚ do Rio Pardo;20,24
+3549805;SÒo JosÚ do Rio Preto;8,67
+3550001;SÒo LuÝs do Paraitinga;37,17
+3550100;SÒo Manuel;11,06
+3550209;SÒo Miguel Arcanjo;29,61
+3550407;SÒo Pedro;22,84
+3550506;SÒo Pedro do Turvo;17,15
+3550605;SÒo Roque;46,57
+3550704;SÒo SebastiÒo;88,37
+3550803;SÒo SebastiÒo da Grama;21,15
+3550902;SÒo SimÒo;19,95
+3551009;SÒo Vicente;69,39
+3551108;SarapuÝ;25,36
+3551207;Sarutaiß;19,07
+3551306;Sebastian¾polis do Sul;17,44
+3551405;Serra Azul;22,21
+3551603;Serra Negra;23,03
+3551504;Serrana;14,50
+3551702;SertÒozinho;9,38
+3551801;Sete Barras;78,58
+3551900;SeverÝnia;7,99
+3552007;Silveiras;28,41
+3552106;Socorro;19,07
+3552205;Sorocaba;18,95
+3552304;Sud Mennucci;8,04
+3552403;SumarÚ;7,26
+3552502;Suzano;30,57
+3552601;TabapuÒ;12,90
+3552700;Tabatinga;11,10
+3552809;TaboÒo da Serra;10,49
+3552908;Taciba;12,47
+3553005;TaguaÝ;13,76
+3553104;Taiaþu;10,23
+3553203;Tai·va;6,69
+3553302;Tamba·;21,77
+3553401;Tanabi;10,06
+3553500;TapiraÝ;88,68
+3553609;Tapiratiba;24,32
+3553708;Taquaritinga;10,51
+3553807;Taquarituba;15,83
+3553906;Tarabai;7,61
+3554003;TatuÝ;13,57
+3554102;TaubatÚ;21,22
+3554201;Tejupß;18,75
+3554300;Teodoro Sampaio;28,93
+3554409;Terra Roxa;7,42
+3554508;TietÛ;13,81
+3554607;Timburi;29,03
+3554706;Torrinha;13,59
+3554805;TremembÚ;27,93
+3554904;TrÛs Fronteiras;8,46
+3555000;TupÒ;9,92
+3555109;Tupi Paulista;5,59
+3555208;Turi·ba;11,91
+3555307;Turmalina;12,75
+3555406;Ubatuba;89,75
+3555505;Ubirajara;16,65
+3555604;Uchoa;10,53
+3555703;UniÒo Paulista;12,21
+3555802;UrÔnia;10,37
+3555901;Uru;7,62
+3556008;UrupÛs;12,09
+3556206;Valinhos;20,75
+3556107;Valentim Gentil;13,38
+3556305;ValparaÝso;14,08
+3556404;Vargem Grande do Sul;13,83
+3556503;Vßrzea Paulista;20,03
+3556602;Vera Cruz;22,36
+3556701;Vinhedo;23,91
+3556800;Viradouro;5,74
+3556909;Vista Alegre do Alto;5,79
+3557006;Votorantim;29,45
+3557105;Votuporanga;13,16
+3557204;Chavantes;11,51
+3556453;Vargem Grande Paulista;25,61
+3507456;Borebi;14,13
+3513850;Dirce Reis;15,15
+3514957;Emba·ba;10,46
+3515194;EspÝrito Santo do Turvo;10,86
+3515350;Euclides da Cunha Paulista;9,84
+3518859;Guataparß;13,09
+3519253;Iaras;18,68
+3532058;Motuca;10,29
+3544251;Rosana;16,11
+3553955;TarumÒ;5,20
+3500758;Alambari;21,91
+3501152;AlumÝnio;28,21
+3502754;Araþariguama;46,27
+3503158;ArapeÝ;40,79
+3503950;Aspßsia;9,78
+3505351;Barra do ChapÚu;46,37
+3506359;Bertioga;84,21
+3507159;Bom Sucesso de ItararÚ;49,33
+3509254;Cajati;60,45
+3509452;Campina do Monte Alegre;26,44
+3510153;Canitar;8,78
+3514924;Elisißrio;15,88
+3515129;Emilian¾polis;10,65
+3515152;Engenheiro Coelho;10,97
+3557303;Estiva Gerbi;11,45
+3519055;Holambra;14,61
+3519071;HortolÔndia;4,49
+3520442;Ilha Solteira;6,06
+3522158;Ita¾ca;52,21
+3528858;Marapoama;9,80
+3532843;Nova CanaÒ Paulista;8,86
+3533254;Novais;11,33
+3536257;Parisi;10,37
+3537156;Pedrinhas Paulista;3,85
+3540259;Pontalinda;12,90
+3540754;Potim;6,15
+3543253;RibeirÒo Grande;63,42
+3545159;Saltinho;16,04
+3548054;Santo Ant¶nio do Aracanguß;11,32
+3549250;SÒo JoÒo de Iracema;18,37
+3552551;Suzanßpolis;10,58
+3553856;TaquarivaÝ;18,40
+3554953;Tuiuti;19,28
+3555356;Ubarana;9,67
+3556354;Vargem;30,78
+3520426;Ilha Comprida;70,67
+3522653;ItapirapuÒ Paulista;46,24
+3527256;Lourdes;13,95
+3529658;Mes¾polis;7,87
+3532827;Nova Campina;39,89
+3549953;SÒo Lourenþo da Serra;78,45
+3554656;Torre de Pedra;31,94
+3557154;Zacarias;8,44
+3503356;Arco-═ris;13,74
+3507753;Brejo Alegre;8,51
+3509957;Canas;11,19
+3540853;Pracinha;6,32
+3541059;PratÔnia;13,28
+3541653;Quadra;13,61
+3546256;Santa Cruz da Esperanþa;28,98
+3547650;Santa Salete;12,09
+3556958;Vit¾ria Brasil;8,38
+3521150;Ipiguß;12,68
+3553658;Taquaral;4,80
+3515657;FernÒo;20,88
+3516853;GaviÒo Peixoto;10,48
+3525854;Jumirim;15,90
+3532157;Nantes;7,26
+3532868;Nova Castilho;14,01
+3534757;Ouroeste;13,15
+3536570;PaulistÔnia;18,84
+3543238;RibeirÒo dos ═ndios;8,54
+3554755;Trabiju;22,09
